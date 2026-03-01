@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHOOTER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #050510;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    #game-container canvas {
+      display: block;
+      image-rendering: pixelated;
+      box-shadow: 0 0 40px rgba(52, 152, 219, 0.3), 0 0 80px rgba(52, 152, 219, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Phaser 3 -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+
+  <!-- Config & Systems -->
+  <script src="js/systems/LevelConfig.js"></script>
+  <script src="js/systems/WaveManager.js"></script>
+
+  <!-- Entities -->
+  <script src="js/entities/MagicBox.js"></script>
+  <script src="js/entities/Bullet.js"></script>
+  <script src="js/entities/Enemy.js"></script>
+  <script src="js/entities/Player.js"></script>
+
+  <!-- Scenes -->
+  <script src="js/scenes/MenuScene.js"></script>
+  <script src="js/scenes/UIScene.js"></script>
+  <script src="js/scenes/GameScene.js"></script>
+  <script src="js/scenes/GameOverScene.js"></script>
+  <script src="js/scenes/VictoryScene.js"></script>
+  <script src="js/scenes/LevelTransitionScene.js"></script>
+
+  <!-- Main -->
+  <script src="js/main.js"></script>
+</body>
+</html>
